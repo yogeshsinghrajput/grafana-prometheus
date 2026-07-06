@@ -1,6 +1,0 @@
----
-# Handlers for common role
-- name: restart systemd-timesyncd
-  systemd:
-    name: systemd-timesyncd
-    state: restarted

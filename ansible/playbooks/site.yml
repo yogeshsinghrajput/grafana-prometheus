@@ -1,3 +1,0 @@
----
-- name: Master Infrastructure Playbook
-  import_playbook: deploy_monitoring.yml
